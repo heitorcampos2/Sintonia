@@ -1,13 +1,14 @@
 {
-  "version": "4.0",
-  "date": "2026-11-22",
+  "version": "4.0.1",
+  "date": "2026-12-06",
   "notes": [
-    "Melhoria de desempenho",
-    "Aviso de atualização (como o SmartTube): na 1ª abertura do dia, se saiu versão nova, o APK já vem baixado e aparece Instalar / Cancelar (no PC: Atualizar agora / Cancelar)",
-    "Visual novo de fábrica: estilo Neon, fundo Preto OLED e cor azul (dá para mudar em Tema e cores / Personalização)"
+    "Downloads: quando o provedor não entrega o vídeo (resposta vazia ou página de erro, comum com a lista em uso no player ou em outro aparelho), o download tenta de novo e, se não vier nada, mostra \"Tentar de novo\". Antes aparecia \"Concluído · 0 MB\"",
+    "Android TV / TV box: download vazio ou cortado no meio não aparece mais como concluído; \"Tentar de novo\" continua de onde parou",
+    "Downloads antigos que ficaram com 0 MB voltam com \"Tentar de novo\" e recomeçam do zero",
+    "Menu lateral recolhido: ícones e logo de volta, nome ao parar o mouse e o menu continua recolhido na próxima abertura"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.apk",
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.1.apk",
     "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.0.1.zip",
     "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.0.1_all.deb",
     "lg": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.0.1.ipk"

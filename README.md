@@ -8,8 +8,8 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 
 <br>
 
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.apk">
-  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.1.apk">
+  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
 </a>
 
 <br><br>
@@ -60,9 +60,10 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 - **Portal Stalker / MAC**
 - Várias fontes cadastradas, com troca rápida e atualização do catálogo
 
-### 🆕 Novo na 4.0.1 (Windows, Linux e TV LG; o APK do Android sai em seguida)
+### 🆕 Novo na 4.0.1
 - Downloads: quando o provedor não entrega o vídeo (resposta vazia ou página de erro, comum com a lista em uso no player ou em outro aparelho), o download tenta de novo e, se não vier nada, mostra o aviso com "Tentar de novo". Antes aparecia "Concluído · 0 MB"
 - Downloads antigos que ficaram com 0 MB passam a aparecer com "Tentar de novo" e recomeçam do zero
+- Android TV / TV box: download vazio ou cortado no meio não aparece mais como concluído; "Tentar de novo" continua de onde parou
 - Antes de baixar, o Sintonia libera a conexão de canais parados (provedores que só aceitam 1 conexão)
 - Menu lateral recolhido: os ícones e a logo voltaram a aparecer, cada item mostra o nome ao parar o mouse e o menu continua recolhido na próxima abertura
 
@@ -289,7 +290,7 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 
 | Plataforma | Arquivo | Requisitos |
 |---|---|---|
-| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.0.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.apk) | Android 7 ou mais novo |
+| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.0.1.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.0.1.apk) | Android 7 ou mais novo |
 | 🪟 **Windows** | [Sintonia-Windows-4.0.1.zip](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.0.1.zip) | Windows 10/11 (o instalador instala o Python se faltar) |
 | 🐧 **Linux** (Ubuntu / Debian / udroid) | [sintonia_4.0.1_all.deb](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.0.1_all.deb) | Python 3 |
 | 📺 **TV LG** (webOS) | [Sintonia-TV-LG-4.0.1.ipk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.0.1.ipk) | Modo desenvolvedor ativado |
@@ -301,7 +302,7 @@ Os arquivos ficam na pasta **[`downloads/`](downloads)**.
 <details>
 <summary><b>🤖 Android</b></summary>
 
-1. Baixe o **Sintonia-4.0.apk** no aparelho (ou copie por pendrive).
+1. Baixe o **Sintonia-4.0.1.apk** no aparelho (ou copie por pendrive).
 2. Abra pelo gerenciador de arquivos.
 3. Se pedir, permita **"instalar apps de fontes desconhecidas"**.
 
