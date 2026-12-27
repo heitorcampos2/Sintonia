@@ -1,16 +1,27 @@
-﻿SINTONIA 4.2.1 - COMO INSTALAR
+﻿SINTONIA 4.3.0 - COMO INSTALAR
 Desenvolvido por Heitor Campos (GitHub: heitorcampos2)
 ==========================================================
 
 PASTAS
-  Android\   -> Sintonia-4.2.1.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
-  Linux\     -> sintonia_4.2.1_all.deb  (tablet com Ubuntu/udroid)
+  Android\   -> Sintonia-4.3.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
+  Linux\     -> sintonia_4.3.0_all.deb  (tablet com Ubuntu/udroid)
   TV LG: DESCONTINUADA. A 4.1.1 e a ultima versao (Sintonia-TV-LG-4.1.1.ipk).
-  Windows\   -> Sintonia-Windows-4.2.1.zip  (PC)
+  Windows\   -> Sintonia-Windows-4.3.0.zip  (PC)
 
 ----------------------------------------------------------
-NOVIDADES DA 4.2.1
+NOVIDADES DA 4.3.0
 ----------------------------------------------------------
+- Android TV mais fluida: o foco responde na hora e as listas
+  deslizam ao mudar de fileira (da para desligar em
+  Personalizacao  Rolagem suave)
+- A atualizacao da lista nao trava mais o controle: ela e
+  processada separada da tela
+- Trocar de menu e de categoria ficou mais rapido: aparece
+  primeiro o que cabe na tela e o resto completa em seguida
+- Efeitos visuais mais leves (desfoque, brilho e sombras), com
+  o mesmo visual
+
+DA 4.2.1:
 - Episodios das series: nao ficam mais na fila atras do
   download da lista. Se o servidor falhar, o Sintonia insiste
   sozinho e aparece o botao "Tentar de novo"
@@ -304,20 +315,20 @@ DA 2.0.7:
 ----------------------------------------------------------
 1) TABLET LINUX (udroid) - pacote .deb
 ----------------------------------------------------------
-Copie o sintonia_4.2.1_all.deb para a pasta Download do tablet
+Copie o sintonia_4.3.0_all.deb para a pasta Download do tablet
 e cole no terminal do Ubuntu:
 
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-cp /sdcard/Download/sintonia_4.2.1_all.deb ~/ && sudo apt install -y ~/sintonia_4.2.1_all.deb
+cp /sdcard/Download/sintonia_4.3.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.3.0_all.deb
 sintonia --abrir
 
 Se nao achar o arquivo, troque /sdcard/Download por ~/storage/downloads
-Confira em Menu > Sobre: "Versao 4.2.1 - instalada".
+Confira em Menu > Sobre: "Versao 4.3.0 - instalada".
 
 ----------------------------------------------------------
 2) ANDROID (celular, tablet, TV box) - .apk
 ----------------------------------------------------------
-Copie o Sintonia-4.2.1.apk para o aparelho (pendrive ou Download)
+Copie o Sintonia-4.3.0.apk para o aparelho (pendrive ou Download)
 e abra pelo gerenciador de arquivos. Se pedir, permita
 "instalar apps de fontes desconhecidas".
 Na TV/TV box o app aparece na tela inicial e usa a tela

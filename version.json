@@ -1,7 +1,11 @@
 {
-  "version": "4.2.1",
+  "version": "4.3.0",
   "date": "2026-12-27",
   "notes": [
+    "Android TV mais fluida: o foco responde na hora e as listas deslizam ao mudar de fileira (dá para desligar em Personalização › Rolagem suave)",
+    "A atualização da lista não trava mais o controle: ela é processada separada da tela",
+    "Trocar de menu e de categoria ficou mais rápido: aparece primeiro o que cabe na tela e o resto completa em seguida",
+    "Efeitos visuais mais leves (desfoque, brilho e sombras), com o mesmo visual",
     "Episódios das séries: não ficam mais na fila atrás do download da lista. Se o servidor falhar, o Sintonia insiste sozinho e aparece o botão \"Tentar de novo\"",
     "Servidor da lista com erro 525 ou 526 (certificado do provedor com problema): o Sintonia insiste várias vezes seguidas em vez de desistir na primeira",
     "TV ao vivo na Android TV: se passar de 4 segundos, a tela mostra o tempo, a tentativa e o que está acontecendo (esperando o servidor, recebendo o vídeo ou o erro). Desiste em menos tempo e diz o motivo",
@@ -13,9 +17,9 @@
     "TV LG (webOS): versão descontinuada. A 4.1.1 é a última e não recebe mais atualizações"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.2.1.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.2.1.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.2.1_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.3.0.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.3.0.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.3.0_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }
