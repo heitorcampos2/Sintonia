@@ -1,16 +1,35 @@
-﻿SINTONIA 2.5.3 - COMO INSTALAR
+﻿SINTONIA 4.2.0 - COMO INSTALAR
 Desenvolvido por Heitor Campos (GitHub: heitorcampos2)
 ==========================================================
 
 PASTAS
-  Android\   -> Sintonia-2.5.3.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
-  Linux\     -> sintonia_2.5.3_all.deb  (tablet com Ubuntu/udroid)
-  TV LG\     -> Sintonia-TV-LG-2.5.3.ipk  (TV LG webOS, modo desenvolvedor)
-  Windows\   -> Sintonia-Windows-2.5.3.zip  (PC)
+  Android\   -> Sintonia-4.2.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
+  Linux\     -> sintonia_4.2.0_all.deb  (tablet com Ubuntu/udroid)
+  TV LG: DESCONTINUADA. A 4.1.1 e a ultima versao (Sintonia-TV-LG-4.1.1.ipk).
+  Windows\   -> Sintonia-Windows-4.2.0.zip  (PC)
 
 ----------------------------------------------------------
-NOVIDADES DA 2.5.3
+NOVIDADES DA 4.2.0
 ----------------------------------------------------------
+- Android TV: canal favorito aberto pela tela inicial da TV
+  nao fica mais preso em "Carregando...". O player abre na
+  hora, sem esperar a interface carregar
+- TV ao vivo abre mais rapido: a atualizacao da lista (canais,
+  filmes e series) espera o canal abrir; antes ela baixava
+  junto e disputava a internet com o video
+- Servidor que aceita a conexao e nao manda o video: o
+  Sintonia percebe em 12 segundos, abre conexao nova e alterna
+  o formato (TS e HLS). Se em cerca de 1 minuto nao abrir, diz
+  o motivo e OK tenta de novo
+- Ao sair do player, a conexao com o provedor e solta na hora
+  (listas de 1 tela)
+- Canais YouTube: ao vivo e videos voltaram a tocar, agora com
+  o mesmo cliente que o SmartTube usa. Videos comuns em ate
+  1080p (antes 360p)
+- TV LG (webOS): versao descontinuada. A 4.1.1 e a ultima e
+  nao recebe mais atualizacoes
+
+DA 2.5.3:
 - TV (Android TV e LG): relogio e data no menu lateral, logo abaixo
   de Configuracoes.
 - TV: navegacao com o controle mais rapida em listas grandes e capas
@@ -273,20 +292,20 @@ DA 2.0.7:
 ----------------------------------------------------------
 1) TABLET LINUX (udroid) - pacote .deb
 ----------------------------------------------------------
-Copie o sintonia_2.5.3_all.deb para a pasta Download do tablet
+Copie o sintonia_4.2.0_all.deb para a pasta Download do tablet
 e cole no terminal do Ubuntu:
 
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-cp /sdcard/Download/sintonia_2.5.3_all.deb ~/ && sudo apt install -y ~/sintonia_2.5.3_all.deb
+cp /sdcard/Download/sintonia_4.2.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.2.0_all.deb
 sintonia --abrir
 
 Se nao achar o arquivo, troque /sdcard/Download por ~/storage/downloads
-Confira em Menu > Sobre: "Versao 2.5.3 - instalada".
+Confira em Menu > Sobre: "Versao 4.2.0 - instalada".
 
 ----------------------------------------------------------
 2) ANDROID (celular, tablet, TV box) - .apk
 ----------------------------------------------------------
-Copie o Sintonia-2.5.3.apk para o aparelho (pendrive ou Download)
+Copie o Sintonia-4.2.0.apk para o aparelho (pendrive ou Download)
 e abra pelo gerenciador de arquivos. Se pedir, permita
 "instalar apps de fontes desconhecidas".
 Na TV/TV box o app aparece na tela inicial e usa a tela
@@ -304,7 +323,7 @@ Para atualizar: Menu Iniciar > Sintonia > Parar o Sintonia,
 instale por cima e abra o Sintonia de novo.
 
 ----------------------------------------------------------
-4) TV LG (webOS) - .ipk  (pelo celular Android com Termux)
+4) TV LG (webOS) - DESCONTINUADA (ultima versao: 4.1.1) - .ipk  (pelo celular Android com Termux)
 ----------------------------------------------------------
 Na TV: LG Content Store > app "Developer Mode" > ative
 Dev Mode Status e Key Server. Anote o IP e a Passphrase.
@@ -316,7 +335,7 @@ pkg update -y && pkg install -y nodejs
 npm install -g @webos-tools/cli
 ares-setup-device -a tv -i "host=IP_DA_TV" -i "port=9922" -i "username=prisoner"
 ares-novacom --device tv --getkey
-ares-install --device tv ~/storage/downloads/Sintonia-TV-LG-2.5.3.ipk
+ares-install --device tv ~/storage/downloads/Sintonia-TV-LG-4.1.1.ipk
 
 (troque IP_DA_TV pelo IP; no --getkey digite a Passphrase)
 A cada 50 horas renove o modo desenvolvedor:

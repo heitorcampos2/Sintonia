@@ -1,19 +1,18 @@
 {
-  "version": "4.1.1",
-  "date": "2026-12-06",
+  "version": "4.2.0",
+  "date": "2026-12-27",
   "notes": [
-    "Correção: escolher uma opção nas listas de escolha (Tema festivo, Atualizar a lista a cada, Tema e outras) não salvava; agora vale na hora e continua depois de reabrir",
-    "Correção: tema de Ano Novo não abria a tela",
-    "Nova seção Atualização da lista: atualizar sempre que abrir o aplicativo, a cada 4, 6, 8 ou 12 horas, 1 vez por dia ou 1 vez por semana, e o botão \"Atualizar a lista agora\". Resolve canal que para de abrir até atualizar a lista",
-    "Lista e guia (EPG) passam a atualizar a cada 6 horas por padrão; a lista nova chega em segundo plano",
-    "Temas festivos (Tema e cores / Personalização): Natal com pisca-pisca, árvore quadrada com luzes e contorno neon e neve caindo; Ano Novo com fogos, brilho dourado e brinde. O padrão continua sem tema",
-    "Versão nova: ao abrir o app aparece a janela \"Atualizar agora / Atualizar mais tarde\" sempre que houver atualização"
+    "Android TV: canal favorito aberto pela tela inicial da TV não fica mais preso em \"Carregando…\". O player abre na hora, sem esperar a interface carregar",
+    "TV ao vivo abre mais rápido: a atualização da lista (canais, filmes e séries) espera o canal abrir; antes ela baixava junto e disputava a internet com o vídeo",
+    "Servidor que aceita a conexão e não manda o vídeo: o Sintonia percebe em 12 segundos, abre conexão nova e alterna o formato (TS e HLS). Se em cerca de 1 minuto não abrir, diz o motivo e OK tenta de novo",
+    "Ao sair do player, a conexão com o provedor é solta na hora (listas de 1 tela)",
+    "Canais YouTube: ao vivo e vídeos voltaram a tocar, agora com o mesmo cliente que o SmartTube usa. Vídeos comuns em até 1080p (antes 360p)",
+    "TV LG (webOS): versão descontinuada. A 4.1.1 é a última e não recebe mais atualizações"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.1.1.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.1.1.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.1.1_all.deb",
-    "lg": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.1.1.ipk"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.2.0.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.2.0.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.2.0_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }

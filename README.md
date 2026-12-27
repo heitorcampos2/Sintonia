@@ -2,26 +2,31 @@
 
 # 📡 Sintonia
 
-**Player IPTV moderno para Android, Android TV, TV LG (webOS), Windows e Linux.**
+**Player IPTV moderno para Android, Android TV, Windows e Linux.**
 
 TV ao vivo com guia de programação, filmes, séries, downloads e gravações — tudo em uma interface escura, rápida e feita para celular, PC e controle remoto.
 
 <br>
 
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.1.1.apk">
-  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.1.1-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.2.0.apk">
+  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.2.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
 </a>
 
 <br><br>
 
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.1.1.zip"><img src="https://img.shields.io/badge/Windows-.zip-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"></a>
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.1.1_all.deb"><img src="https://img.shields.io/badge/Linux-.deb-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.1.1.ipk"><img src="https://img.shields.io/badge/TV%20LG-webOS%20.ipk-A50034?style=flat-square&logo=lg&logoColor=white" alt="TV LG"></a>
-<img src="https://img.shields.io/badge/vers%C3%A3o-4.1.1-blue?style=flat-square" alt="Versão 4.1.1">
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.2.0.zip"><img src="https://img.shields.io/badge/Windows-.zip-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"></a>
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.2.0_all.deb"><img src="https://img.shields.io/badge/Linux-.deb-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
+<a href="#tv-lg-descontinuada"><img src="https://img.shields.io/badge/TV%20LG-descontinuada-lightgrey?style=flat-square&logo=lg&logoColor=white" alt="TV LG: descontinuada"></a>
+<img src="https://img.shields.io/badge/vers%C3%A3o-4.2.0-blue?style=flat-square" alt="Versão 4.2.0">
 
 </div>
 
 ---
+
+<a id="tv-lg-descontinuada"></a>
+
+> [!WARNING]
+> **TV LG (webOS): versão descontinuada em 27/12/2026.** A **4.1.1** é a última versão para TV LG: continua disponível para baixar, mas não recebe mais correções nem novidades. Para continuar recebendo atualizações na TV, use uma TV box ou TV com **Android TV**.
 
 ## 📸 Telas
 
@@ -31,7 +36,7 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
   </tr>
   <tr>
     <td width="32%" align="center"><img src="docs/telas/android-tv-ao-vivo.png" alt="Sintonia no Android" width="260"><br><sub><b>Android</b> — celular</sub></td>
-    <td align="center"><img src="docs/telas/tv-lg-series.png" alt="Sintonia na TV LG — Séries"><br><sub><b>TV LG (webOS)</b> — Séries com navegação por controle remoto</sub></td>
+    <td align="center"><img src="docs/telas/tv-lg-series.png" alt="Sintonia na TV LG — Séries"><br><sub><b>TV LG (webOS), descontinuada</b> — Séries com navegação por controle remoto</sub></td>
   </tr>
 </table>
 
@@ -60,7 +65,15 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 - **Portal Stalker / MAC**
 - Várias fontes cadastradas, com troca rápida e atualização do catálogo
 
-### 🆕 Novo na 4.1.1
+### 🆕 Novo na 4.2.0
+- Android TV: canal favorito aberto pela tela inicial da TV não fica mais preso em "Carregando…". O player abre na hora, sem esperar a interface carregar
+- TV ao vivo abre mais rápido: a atualização da lista (canais, filmes e séries) espera o canal abrir; antes ela baixava junto e disputava a internet com o vídeo
+- Servidor que aceita a conexão e não manda o vídeo: o Sintonia percebe em 12 segundos, abre conexão nova e alterna o formato (TS e HLS). Se em cerca de 1 minuto não abrir, diz o motivo e OK tenta de novo
+- Ao sair do player, a conexão com o provedor é solta na hora (listas de 1 tela)
+- Canais YouTube: ao vivo e vídeos voltaram a tocar, agora com o mesmo cliente que o SmartTube usa. Vídeos comuns em até 1080p (antes 360p)
+- TV LG (webOS): versão descontinuada. A 4.1.1 é a última e não recebe mais atualizações
+
+### Novo na 4.1.1
 - Correção: escolher uma opção nas listas de escolha (Tema festivo, Atualizar a lista a cada, Tema e outras) não salvava; agora vale na hora e continua depois de reabrir
 - Correção: tema de Ano Novo não abria a tela
 
@@ -300,10 +313,10 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 
 | Plataforma | Arquivo | Requisitos |
 |---|---|---|
-| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.1.1.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.1.1.apk) | Android 7 ou mais novo |
-| 🪟 **Windows** | [Sintonia-Windows-4.1.1.zip](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.1.1.zip) | Windows 10/11 (o instalador instala o Python se faltar) |
-| 🐧 **Linux** (Ubuntu / Debian / udroid) | [sintonia_4.1.1_all.deb](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.1.1_all.deb) | Python 3 |
-| 📺 **TV LG** (webOS) | [Sintonia-TV-LG-4.1.1.ipk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.1.1.ipk) | Modo desenvolvedor ativado |
+| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.2.0.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.2.0.apk) | Android 7 ou mais novo |
+| 🪟 **Windows** | [Sintonia-Windows-4.2.0.zip](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.2.0.zip) | Windows 10/11 (o instalador instala o Python se faltar) |
+| 🐧 **Linux** (Ubuntu / Debian / udroid) | [sintonia_4.2.0_all.deb](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.2.0_all.deb) | Python 3 |
+| 📺 **TV LG** (webOS): **descontinuada** | [Sintonia-TV-LG-4.1.1.ipk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.1.1.ipk) | Última versão: 4.1.1, sem novas atualizações |
 
 Os arquivos ficam na pasta **[`downloads/`](downloads)**.
 
@@ -312,7 +325,7 @@ Os arquivos ficam na pasta **[`downloads/`](downloads)**.
 <details>
 <summary><b>🤖 Android</b></summary>
 
-1. Baixe o **Sintonia-4.1.1.apk** no aparelho (ou copie por pendrive).
+1. Baixe o **Sintonia-4.2.0.apk** no aparelho (ou copie por pendrive).
 2. Abra pelo gerenciador de arquivos.
 3. Se pedir, permita **"instalar apps de fontes desconhecidas"**.
 
@@ -336,13 +349,15 @@ Na TV/TV box o app aparece na tela inicial e usa uma tela própria para controle
 
 ```bash
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-sudo apt install -y ./sintonia_4.1.1_all.deb
+sudo apt install -y ./sintonia_4.2.0_all.deb
 sintonia --abrir
 ```
 </details>
 
 <details>
-<summary><b>📺 TV LG (webOS)</b></summary>
+<summary><b>📺 TV LG (webOS): descontinuada</b></summary>
+
+> A 4.1.1 é a última versão para TV LG. Não haverá novas atualizações.
 
 1. Na TV: **LG Content Store** › app **Developer Mode** › ative *Dev Mode Status* e *Key Server*. Anote o IP e a Passphrase.
 2. Com o celular Android (Termux, instalado pelo F-Droid) na mesma rede Wi-Fi:
