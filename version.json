@@ -1,17 +1,15 @@
 {
-  "version": "4.5.0",
+  "version": "4.5.1",
   "date": "2026-12-27",
   "notes": [
-    "Android TV: legenda em português para filmes e séries, buscada pelo nome em bases externas (OpenSubtitles, Gestdown e SubDL, esta com chave gratuita). No vídeo: botão Legenda ou azul do controle",
-    "O app escolhe a legenda que combina com a duração do vídeo e você pode trocar a legenda, a base e o título ali mesmo",
-    "Legenda adiantada ou atrasada: ajuste de 0,1 em 0,1 segundo, ou Acertar pela fala, que calcula o atraso quando você aperta OK na frase que está ouvindo",
-    "Legenda com tamanho, cor e altura à escolha, e o app lembra tudo em cada filme e episódio",
-    "Atualização em tela própria no menu lateral, com o histórico das versões anteriores. O aviso de versão nova não corta mais"
+    "Android TV: a busca dentro de TV ao Vivo, Séries e Filmes voltou a funcionar. O teclado abria e sumia porque a coluna de categorias pegava o lugar da busca",
+    "Depois de pesquisar, a marcação vai para o primeiro resultado e não some mais",
+    "Segurar OK abre as opções do canal, filme ou série e fica nelas. Antes a tecla repetida apertava Assistir e entrava direto"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.5.0.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.5.0.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.5.0_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.5.1.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.5.1.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.5.1_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }

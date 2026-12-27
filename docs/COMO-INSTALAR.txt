@@ -1,16 +1,26 @@
-﻿SINTONIA 4.5.0 - COMO INSTALAR
+﻿SINTONIA 4.5.1 - COMO INSTALAR
 Desenvolvido por Heitor Campos (GitHub: heitorcampos2)
 ==========================================================
 
 PASTAS
-  Android\   -> Sintonia-4.5.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
-  Linux\     -> sintonia_4.5.0_all.deb  (tablet com Ubuntu/udroid)
+  Android\   -> Sintonia-4.5.1.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
+  Linux\     -> sintonia_4.5.1_all.deb  (tablet com Ubuntu/udroid)
   TV LG: DESCONTINUADA. A 4.1.1 e a ultima versao (Sintonia-TV-LG-4.1.1.ipk).
-  Windows\   -> Sintonia-Windows-4.5.0.zip  (PC)
+  Windows\   -> Sintonia-Windows-4.5.1.zip  (PC)
 
 ----------------------------------------------------------
-NOVIDADES DA 4.5.0
+NOVIDADES DA 4.5.1
 ----------------------------------------------------------
+- Android TV: a busca dentro de TV ao Vivo, Series e Filmes
+  voltou a funcionar. O teclado abria e sumia porque a coluna
+  de categorias pegava o lugar da busca
+- Depois de pesquisar, a marcacao vai para o primeiro
+  resultado e nao some mais
+- Segurar OK abre as opcoes do canal, filme ou serie e fica
+  nelas. Antes a tecla repetida apertava Assistir e entrava
+  direto
+
+DA 4.5.0:
 - Android TV: legenda em portugues para filmes e series,
   buscada pelo nome em bases externas (OpenSubtitles, Gestdown
   e SubDL, esta com chave gratuita). No video: botao Legenda
@@ -355,20 +365,20 @@ DA 2.0.7:
 ----------------------------------------------------------
 1) TABLET LINUX (udroid) - pacote .deb
 ----------------------------------------------------------
-Copie o sintonia_4.5.0_all.deb para a pasta Download do tablet
+Copie o sintonia_4.5.1_all.deb para a pasta Download do tablet
 e cole no terminal do Ubuntu:
 
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-cp /sdcard/Download/sintonia_4.5.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.5.0_all.deb
+cp /sdcard/Download/sintonia_4.5.1_all.deb ~/ && sudo apt install -y ~/sintonia_4.5.1_all.deb
 sintonia --abrir
 
 Se nao achar o arquivo, troque /sdcard/Download por ~/storage/downloads
-Confira em Menu > Sobre: "Versao 4.5.0 - instalada".
+Confira em Menu > Sobre: "Versao 4.5.1 - instalada".
 
 ----------------------------------------------------------
 2) ANDROID (celular, tablet, TV box) - .apk
 ----------------------------------------------------------
-Copie o Sintonia-4.5.0.apk para o aparelho (pendrive ou Download)
+Copie o Sintonia-4.5.1.apk para o aparelho (pendrive ou Download)
 e abra pelo gerenciador de arquivos. Se pedir, permita
 "instalar apps de fontes desconhecidas".
 Na TV/TV box o app aparece na tela inicial e usa a tela
