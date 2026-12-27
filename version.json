@@ -1,7 +1,12 @@
 {
-  "version": "4.3.1",
+  "version": "4.4.0",
   "date": "2026-12-27",
   "notes": [
+    "Ao vivo: reserva de vídeo configurável em Configurações › Reprodutor (Rápida, Equilibrada, Grande e Ultra). Quanto maior, mais o canal aguenta internet lenta ou oscilando",
+    "Canal que congela ou para de chegar é recarregado sozinho, sem precisar sair e abrir de novo",
+    "Internet lenta: depois de travar, o canal junta mais vídeo antes de voltar, e não recarrega à toa enquanto o vídeo está chegando",
+    "Queda curta do servidor passa sem interromper quando há reserva, e o OK mostra quantos segundos estão guardados",
+    "Filmes e séries também usam a reserva escolhida",
     "Android TV: corrigida a travada de vários segundos na primeira ida para Filmes ou Séries depois de abrir o app",
     "Nova abertura animada: um batimento escreve Sintonia IPTV enquanto canais, filmes e séries são preparados. Qualquer botão pula, e dá para desligar em Personalização",
     "Lista guardada entre as aberturas: só o que mudou é regravado, e abrir o app de novo em menos de 1 hora não baixa tudo outra vez",
@@ -21,9 +26,9 @@
     "TV LG (webOS): versão descontinuada. A 4.1.1 é a última e não recebe mais atualizações"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.3.1.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.3.1.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.3.1_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.4.0.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.4.0.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.4.0_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }
