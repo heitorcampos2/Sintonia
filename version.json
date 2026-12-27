@@ -1,7 +1,11 @@
 {
-  "version": "4.3.0",
+  "version": "4.3.1",
   "date": "2026-12-27",
   "notes": [
+    "Android TV: corrigida a travada de vários segundos na primeira ida para Filmes ou Séries depois de abrir o app",
+    "Nova abertura animada: um batimento escreve Sintonia IPTV enquanto canais, filmes e séries são preparados. Qualquer botão pula, e dá para desligar em Personalização",
+    "Lista guardada entre as aberturas: só o que mudou é regravado, e abrir o app de novo em menos de 1 hora não baixa tudo outra vez",
+    "Busca por nome bem mais rápida em listas grandes",
     "Android TV mais fluida: o foco responde na hora e as listas deslizam ao mudar de fileira (dá para desligar em Personalização › Rolagem suave)",
     "A atualização da lista não trava mais o controle: ela é processada separada da tela",
     "Trocar de menu e de categoria ficou mais rápido: aparece primeiro o que cabe na tela e o resto completa em seguida",
@@ -17,9 +21,9 @@
     "TV LG (webOS): versão descontinuada. A 4.1.1 é a última e não recebe mais atualizações"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.3.0.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.3.0.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.3.0_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.3.1.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.3.1.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.3.1_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }
