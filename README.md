@@ -8,16 +8,16 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 
 <br>
 
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.4.0.apk">
-  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.4.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.5.0.apk">
+  <img src="https://img.shields.io/badge/Baixar%20APK-Android%20v4.5.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="56">
 </a>
 
 <br><br>
 
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.4.0.zip"><img src="https://img.shields.io/badge/Windows-.zip-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"></a>
-<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.4.0_all.deb"><img src="https://img.shields.io/badge/Linux-.deb-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.5.0.zip"><img src="https://img.shields.io/badge/Windows-.zip-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"></a>
+<a href="https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.5.0_all.deb"><img src="https://img.shields.io/badge/Linux-.deb-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
 <a href="#tv-lg-descontinuada"><img src="https://img.shields.io/badge/TV%20LG-descontinuada-lightgrey?style=flat-square&logo=lg&logoColor=white" alt="TV LG: descontinuada"></a>
-<img src="https://img.shields.io/badge/vers%C3%A3o-4.4.0-blue?style=flat-square" alt="Versão 4.4.0">
+<img src="https://img.shields.io/badge/vers%C3%A3o-4.5.0-blue?style=flat-square" alt="Versão 4.5.0">
 
 </div>
 
@@ -65,7 +65,14 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 - **Portal Stalker / MAC**
 - Várias fontes cadastradas, com troca rápida e atualização do catálogo
 
-### 🆕 Novo na 4.4.0
+### 🆕 Novo na 4.5.0
+- Android TV: legenda em português para filmes e séries, buscada pelo nome em bases externas (OpenSubtitles, Gestdown e SubDL, esta com chave gratuita). No vídeo: botão Legenda ou azul do controle
+- O app escolhe a legenda que combina com a duração do vídeo e você pode trocar a legenda, a base e o título ali mesmo
+- Legenda adiantada ou atrasada: ajuste de 0,1 em 0,1 segundo, ou Acertar pela fala, que calcula o atraso quando você aperta OK na frase que está ouvindo
+- Legenda com tamanho, cor e altura à escolha, e o app lembra tudo em cada filme e episódio
+- Atualização em tela própria no menu lateral, com o histórico das versões anteriores. O aviso de versão nova não corta mais
+
+### Novo na 4.4.0
 - Ao vivo: reserva de vídeo configurável em Configurações › Reprodutor (Rápida, Equilibrada, Grande e Ultra). Quanto maior, mais o canal aguenta internet lenta ou oscilando
 - Canal que congela ou para de chegar é recarregado sozinho, sem precisar sair e abrir de novo
 - Internet lenta: depois de travar, o canal junta mais vídeo antes de voltar, e não recarrega à toa enquanto o vídeo está chegando
@@ -337,9 +344,9 @@ TV ao vivo com guia de programação, filmes, séries, downloads e gravações �
 
 | Plataforma | Arquivo | Requisitos |
 |---|---|---|
-| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.4.0.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.4.0.apk) | Android 7 ou mais novo |
-| 🪟 **Windows** | [Sintonia-Windows-4.4.0.zip](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.4.0.zip) | Windows 10/11 (o instalador instala o Python se faltar) |
-| 🐧 **Linux** (Ubuntu / Debian / udroid) | [sintonia_4.4.0_all.deb](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.4.0_all.deb) | Python 3 |
+| 🤖 **Android** (celular, tablet, TV box, Android TV) | [Sintonia-4.5.0.apk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.5.0.apk) | Android 7 ou mais novo |
+| 🪟 **Windows** | [Sintonia-Windows-4.5.0.zip](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.5.0.zip) | Windows 10/11 (o instalador instala o Python se faltar) |
+| 🐧 **Linux** (Ubuntu / Debian / udroid) | [sintonia_4.5.0_all.deb](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.5.0_all.deb) | Python 3 |
 | 📺 **TV LG** (webOS): **descontinuada** | [Sintonia-TV-LG-4.1.1.ipk](https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-TV-LG-4.1.1.ipk) | Última versão: 4.1.1, sem novas atualizações |
 
 Os arquivos ficam na pasta **[`downloads/`](downloads)**.
@@ -349,7 +356,7 @@ Os arquivos ficam na pasta **[`downloads/`](downloads)**.
 <details>
 <summary><b>🤖 Android</b></summary>
 
-1. Baixe o **Sintonia-4.4.0.apk** no aparelho (ou copie por pendrive).
+1. Baixe o **Sintonia-4.5.0.apk** no aparelho (ou copie por pendrive).
 2. Abra pelo gerenciador de arquivos.
 3. Se pedir, permita **"instalar apps de fontes desconhecidas"**.
 
@@ -373,7 +380,7 @@ Na TV/TV box o app aparece na tela inicial e usa uma tela própria para controle
 
 ```bash
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-sudo apt install -y ./sintonia_4.4.0_all.deb
+sudo apt install -y ./sintonia_4.5.0_all.deb
 sintonia --abrir
 ```
 </details>
