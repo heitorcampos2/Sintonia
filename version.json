@@ -1,7 +1,11 @@
 {
-  "version": "4.8.0",
+  "version": "4.8.1",
   "date": "2026-12-31",
   "notes": [
+    "Android: atualização corrigida. A versão nova é baixada uma vez só: se já está vindo por trás, Atualizar agora espera terminar e instala sozinho",
+    "Antes de instalar, o app confere o espaço livre e diz quanto falta",
+    "Se a instalação falhar, aparece o motivo e o que fazer",
+    "Os instaladores das versões passadas são apagados, liberando espaço no aparelho",
     "Android TV: personalize o player em Configurações › Personalização › Player, com prévia que muda na hora",
     "Play e pause no centro, à esquerda, à direita ou no meio da tela",
     "Organizar botões: troque de lugar, esconda e mostre os que quiser, vendo como fica em série e no ao vivo",
@@ -15,9 +19,9 @@
     "Os botões do player não ficam mais um por cima do outro"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.8.0.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.8.0.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.8.0_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.8.1.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.8.1.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.8.1_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }

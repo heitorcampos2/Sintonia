@@ -1,16 +1,26 @@
-﻿SINTONIA 4.8.0 - COMO INSTALAR
+﻿SINTONIA 4.8.1 - COMO INSTALAR
 Desenvolvido por Heitor Campos (GitHub: heitorcampos2)
 ==========================================================
 
 PASTAS
-  Android\   -> Sintonia-4.8.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
-  Linux\     -> sintonia_4.8.0_all.deb  (tablet com Ubuntu/udroid)
+  Android\   -> Sintonia-4.8.1.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
+  Linux\     -> sintonia_4.8.1_all.deb  (tablet com Ubuntu/udroid)
   TV LG: DESCONTINUADA. A 4.1.1 e a ultima versao (Sintonia-TV-LG-4.1.1.ipk).
-  Windows\   -> Sintonia-Windows-4.8.0.zip  (PC)
+  Windows\   -> Sintonia-Windows-4.8.1.zip  (PC)
 
 ----------------------------------------------------------
-NOVIDADES DA 4.8.0
+NOVIDADES DA 4.8.1
 ----------------------------------------------------------
+- Android: atualizacao corrigida. A versao nova e baixada
+  uma vez so: se ja esta vindo por tras, Atualizar agora
+  espera terminar e instala sozinho
+- Antes de instalar, o app confere o espaco livre e diz
+  quanto falta
+- Se a instalacao falhar, aparece o motivo e o que fazer
+- Os instaladores das versoes passadas sao apagados,
+  liberando espaco no aparelho
+
+DA 4.8.0:
 - Android TV: personalize o player em Configuracoes >
   Personalizacao > Player, com previa que muda na hora
 - Play e pause no centro, a esquerda, a direita ou no meio
@@ -408,20 +418,20 @@ DA 2.0.7:
 ----------------------------------------------------------
 1) TABLET LINUX (udroid) - pacote .deb
 ----------------------------------------------------------
-Copie o sintonia_4.8.0_all.deb para a pasta Download do tablet
+Copie o sintonia_4.8.1_all.deb para a pasta Download do tablet
 e cole no terminal do Ubuntu:
 
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-cp /sdcard/Download/sintonia_4.8.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.8.0_all.deb
+cp /sdcard/Download/sintonia_4.8.1_all.deb ~/ && sudo apt install -y ~/sintonia_4.8.1_all.deb
 sintonia --abrir
 
 Se nao achar o arquivo, troque /sdcard/Download por ~/storage/downloads
-Confira em Menu > Sobre: "Versao 4.8.0 - instalada".
+Confira em Menu > Sobre: "Versao 4.8.1 - instalada".
 
 ----------------------------------------------------------
 2) ANDROID (celular, tablet, TV box) - .apk
 ----------------------------------------------------------
-Copie o Sintonia-4.8.0.apk para o aparelho (pendrive ou Download)
+Copie o Sintonia-4.8.1.apk para o aparelho (pendrive ou Download)
 e abra pelo gerenciador de arquivos. Se pedir, permita
 "instalar apps de fontes desconhecidas".
 Na TV/TV box o app aparece na tela inicial e usa a tela
