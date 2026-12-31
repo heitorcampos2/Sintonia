@@ -1,17 +1,23 @@
 {
-  "version": "4.6.0",
-  "date": "2026-12-27",
+  "version": "4.8.0",
+  "date": "2026-12-31",
   "notes": [
-    "Legenda em português também no celular, Windows e Linux: busca pelo nome nas mesmas bases da TV, com troca de legenda, base e título dentro do vídeo",
-    "Acertar pela fala com toque ou mouse: toque na frase na hora em que ouvir e o atraso é calculado. Também há ajuste de 0,1 em 0,1 segundo",
-    "Tamanho, cor e altura da legenda à escolha, legenda do próprio aparelho e próximo episódio já com legenda. Opções em Menu › Reprodutor",
-    "No teclado do PC: C abre a legenda, G adianta e H atrasa",
-    "Novo tema festivo Love love, na TV, celular e PC: varal de corações, dois corações batendo e corações subindo pela tela"
+    "Android TV: personalize o player em Configurações › Personalização › Player, com prévia que muda na hora",
+    "Play e pause no centro, à esquerda, à direita ou no meio da tela",
+    "Organizar botões: troque de lugar, esconda e mostre os que quiser, vendo como fica em série e no ao vivo",
+    "Tamanho e formato dos botões, título em cima ou embaixo, relógio, linha do tempo, fundo da barra, cor só do player, tempo para esconder e quantos segundos avançar e voltar",
+    "Sete modelos prontos para começar, e Voltar ao padrão quando quiser",
+    "Personalização não fica mais se redesenhando quando a lista está sem conexão",
+    "Android TV: player com visual novo em filmes, séries e ao vivo, com as cores do tema escolhido",
+    "O título aparece no player: nome da série com T1 - E1 e o nome do episódio, nome do filme ou do canal. O relógio e a hora em que o vídeo termina ficam ao lado",
+    "Linha do tempo pelo controle: ◀ ▶ mostram para onde vai e o vídeo só pula quando você solta. Segurando a seta, anda mais rápido",
+    "Áudio, legenda, velocidade e tela abrem em listas para escolher. As legendas do vídeo e a busca na internet ficam no mesmo botão",
+    "Os botões do player não ficam mais um por cima do outro"
   ],
   "files": {
-    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.6.0.apk",
-    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.6.0.zip",
-    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.6.0_all.deb"
+    "android": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-4.8.0.apk",
+    "windows": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/Sintonia-Windows-4.8.0.zip",
+    "linux": "https://github.com/heitorcampos2/Sintonia/raw/main/downloads/sintonia_4.8.0_all.deb"
   },
   "page": "https://github.com/heitorcampos2/Sintonia"
 }

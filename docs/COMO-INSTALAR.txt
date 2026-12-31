@@ -1,16 +1,45 @@
-﻿SINTONIA 4.6.0 - COMO INSTALAR
+﻿SINTONIA 4.8.0 - COMO INSTALAR
 Desenvolvido por Heitor Campos (GitHub: heitorcampos2)
 ==========================================================
 
 PASTAS
-  Android\   -> Sintonia-4.6.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
-  Linux\     -> sintonia_4.6.0_all.deb  (tablet com Ubuntu/udroid)
+  Android\   -> Sintonia-4.8.0.apk  (celular, tablet e TV/TV box Android 7 ou mais novo)
+  Linux\     -> sintonia_4.8.0_all.deb  (tablet com Ubuntu/udroid)
   TV LG: DESCONTINUADA. A 4.1.1 e a ultima versao (Sintonia-TV-LG-4.1.1.ipk).
-  Windows\   -> Sintonia-Windows-4.6.0.zip  (PC)
+  Windows\   -> Sintonia-Windows-4.8.0.zip  (PC)
 
 ----------------------------------------------------------
-NOVIDADES DA 4.6.0
+NOVIDADES DA 4.8.0
 ----------------------------------------------------------
+- Android TV: personalize o player em Configuracoes >
+  Personalizacao > Player, com previa que muda na hora
+- Play e pause no centro, a esquerda, a direita ou no meio
+  da tela
+- Organizar botoes: troque de lugar, esconda e mostre os que
+  quiser, vendo como fica em serie e no ao vivo
+- Tamanho e formato dos botoes, titulo em cima ou embaixo,
+  relogio, linha do tempo, fundo da barra, cor so do player,
+  tempo para esconder e quantos segundos avancar e voltar
+- Sete modelos prontos para comecar, e Voltar ao padrao
+  quando quiser
+- Personalizacao nao fica mais se redesenhando quando a
+  lista esta sem conexao
+
+DA 4.7.0:
+- Android TV: player com visual novo em filmes, series e ao
+  vivo, com as cores do tema escolhido
+- O titulo aparece no player: nome da serie com T1 - E1 e o
+  nome do episodio, nome do filme ou do canal. O relogio e a
+  hora em que o video termina ficam ao lado
+- Linha do tempo pelo controle: as setas mostram para onde
+  vai e o video so pula quando voce solta. Segurando a seta,
+  anda mais rapido
+- Audio, legenda, velocidade e tela abrem em listas para
+  escolher. As legendas do video e a busca na internet ficam
+  no mesmo botao
+- Os botoes do player nao ficam mais um por cima do outro
+
+DA 4.6.0:
 - Legenda em portugues tambem no celular, Windows e Linux:
   busca pelo nome nas mesmas bases da TV, com troca de
   legenda, base e titulo dentro do video
@@ -379,20 +408,20 @@ DA 2.0.7:
 ----------------------------------------------------------
 1) TABLET LINUX (udroid) - pacote .deb
 ----------------------------------------------------------
-Copie o sintonia_4.6.0_all.deb para a pasta Download do tablet
+Copie o sintonia_4.8.0_all.deb para a pasta Download do tablet
 e cole no terminal do Ubuntu:
 
 sintonia --parar 2>/dev/null; pkill -f "sintonia" 2>/dev/null; sleep 1
-cp /sdcard/Download/sintonia_4.6.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.6.0_all.deb
+cp /sdcard/Download/sintonia_4.8.0_all.deb ~/ && sudo apt install -y ~/sintonia_4.8.0_all.deb
 sintonia --abrir
 
 Se nao achar o arquivo, troque /sdcard/Download por ~/storage/downloads
-Confira em Menu > Sobre: "Versao 4.6.0 - instalada".
+Confira em Menu > Sobre: "Versao 4.8.0 - instalada".
 
 ----------------------------------------------------------
 2) ANDROID (celular, tablet, TV box) - .apk
 ----------------------------------------------------------
-Copie o Sintonia-4.6.0.apk para o aparelho (pendrive ou Download)
+Copie o Sintonia-4.8.0.apk para o aparelho (pendrive ou Download)
 e abra pelo gerenciador de arquivos. Se pedir, permita
 "instalar apps de fontes desconhecidas".
 Na TV/TV box o app aparece na tela inicial e usa a tela
